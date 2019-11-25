@@ -35,11 +35,11 @@ git clone https://github.com/riscv/riscv-tools.git
 **How to debug**  
 1. install eclipse    
 2. create debug configuration in eclipse for spike  
-  
+  ![](https://github.com/ShuyunJia/baremetal-plic/blob/master/images/image0.png)
 3. set arguments to spike  
- 
+ ![](https://github.com/ShuyunJia/baremetal-plic/blob/master/images/image1.png)
 4. press debug configuration button 
 5. add expressions  
-
+![](https://github.com/ShuyunJia/baremetal-plic/blob/master/images/image2.png)
 6. resume run and type spike debug options in console  
-  
+  ![](https://github.com/ShuyunJia/baremetal-plic/blob/master/images/image3.png)
